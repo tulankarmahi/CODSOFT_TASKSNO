@@ -9,6 +9,8 @@ This project predicts whether a passenger survived the Titanic disaster using Ma
 - NumPy
 - Scikit-learn
 - Jupyter Notebook
+- Matplotlib
+- Seaborn
 
 ## Project Steps
 1. Data Loading
@@ -19,7 +21,14 @@ This project predicts whether a passenger survived the Titanic disaster using Ma
 6. Logistic Regression
 7. Model Training
 8. Survival Prediction
-9. Model Evaluation
+9. Data Visualization
+    - Survival Count
+    - Gender vs Survival
+    - Passenger Class vs Survival
+    - Age Distribution   
+10. Model Evaluation
+    - Accuracy Score
+    - Confusion Matrix Using HeatMap
 
 ## Algorithm Used
 Logistic Regression
