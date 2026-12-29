@@ -1,0 +1,52 @@
+# Sales Prediction Using Python
+
+## Project Overview
+This project focuses on predicting product sales based on advertising expenditure using Machine Learning. Simple Linear Regression is used to understand the relationship between TV advertising and sales.
+
+## Dataset
+The project uses the Advertising dataset containing 200 records and four columns:
+- TV
+- Radio
+- Newspaper
+- Sales
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
+
+## Project Steps
+1. Data Loading
+2. Data Inspection
+3. Data Cleaning
+4. Exploratory Data Analysis (EDA)
+5. Correlation Analysis
+6. Feature Selection
+7. Train-Test Split
+8. Linear Regression Model Training
+9. Sales Prediction
+10. Model Evaluation
+11. Model Visualization
+
+## Machine Learning Algorithm
+Simple Linear Regression
+
+**Input Feature:** TV Advertising  
+**Target Variable:** Sales
+
+## Model Evaluation
+The model was evaluated using:
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- Root Mean Squared Error (RMSE)
+- R² Score
+
+## Conclusion
+The project demonstrates how Simple Linear Regression can be used to predict sales based on TV advertising expenditure. It helped develop practical understanding of data analysis, visualization, and machine learning.
+
+## Author
+Mahi Tulankar
